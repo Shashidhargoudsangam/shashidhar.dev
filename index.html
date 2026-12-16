@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shashidhar Goud Sangam – Cloud &amp; AI Portfolio</title>
+<meta name="description" content="Shashidhar Goud Sangam, final-year B.Tech CSE (Data Science) student focused on cloud, AWS and AI. Projects, certifications and recognitions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2F2F9;--ink:#181A35;--mute:#5C5F7A;--line:#D3D4E6;--card:#FFFFFF;--teal:#4448B0;--teal-d:#2E317F;--amber:#F0875A;--night:#13142B;--r:6px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.02rem/1.65 'DM Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.1;margin:0}
+a{color:var(--teal);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.nav{position:sticky;top:0;z-index:20;background:rgba(242,242,249,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.logo{font:700 1.15rem 'Sora';color:var(--ink);text-decoration:none}
+.nav nav{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none}
+.nav nav a{color:var(--mute);text-decoration:none;font-size:.9rem;font-weight:500;white-space:nowrap}.nav nav a:hover{color:var(--teal)}
+section{padding:76px 0 8px}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:10px}
+.sub{color:var(--mute);max-width:60ch;margin:0 0 30px}
+/* hero */
+.hero{padding:56px 0 20px}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5.5vw,3.8rem);letter-spacing:-.02em}
+.role{font:500 1.05rem 'DM Sans';color:var(--teal-d);margin:14px 0 14px}
+.hero p.intro{max-width:52ch;color:var(--mute)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 18px}
+.btn{display:inline-block;padding:11px 20px;border-radius:var(--r);font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--ink);color:#fff}.btn:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+.social a{margin-right:16px;font-weight:500}
+.feed{background:var(--night);color:#C6C8E6;border-radius:10px;padding:0;font:400 .78rem/1.7 'JetBrains Mono',monospace;box-shadow:0 18px 40px -22px #13142B;overflow:hidden}
+.feed .bar{display:flex;justify-content:space-between;padding:10px 16px;border-bottom:1px solid #2A2C50;color:#9294BC}
+.feed ul{list-style:none;margin:0;padding:12px 16px;min-height:236px}
+.feed li{display:flex;gap:10px;white-space:nowrap;overflow:hidden}
+.feed .t{color:#7375A0}.feed .ok{color:#8FD6C0}.feed .warn{color:var(--amber);font-weight:500}
+.feed li.new{animation:in .5s ease}@keyframes in{from{opacity:0;transform:translateY(6px)}}
+/* about */
+.cols{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);background:var(--card);padding:5px 12px;border-radius:99px;font-size:.88rem}
+.about-int li{padding:9px 0;border-bottom:1px solid var(--line);list-style:none}.about-int{padding:0;margin:0}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.skills div{background:var(--card);border-left:4px solid var(--teal);padding:18px 20px;border-radius:0 var(--r) var(--r) 0}
+.skills h3{font-size:1.05rem;margin-bottom:10px}
+/* projects */
+.proj{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;margin-bottom:18px;display:grid;grid-template-columns:200px 1fr;gap:26px}
+.proj .when{font:500 .8rem 'JetBrains Mono',monospace;color:var(--mute)}
+.proj h3{font-size:1.4rem;margin-bottom:8px}
+.proj ul{margin:10px 0 14px;padding-left:18px}.proj li{margin:2px 0}
+.stack{font:400 .82rem 'JetBrains Mono',monospace;color:var(--teal-d)}
+.proj.featured{border-color:var(--teal);box-shadow:6px 6px 0 var(--teal)}
+/* timeline */
+.tl{border-left:2px solid var(--teal);margin-left:6px;padding-left:24px}
+.tl article{position:relative;margin-bottom:26px}.tl article:before{content:"";position:absolute;left:-32px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--teal)}
+.tl h3{font-size:1.2rem}.tl .meta{color:var(--mute);font-size:.9rem}.tl ul{margin:8px 0 0;padding-left:18px}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.card b{display:block}.card span{color:var(--mute);font-size:.88rem}
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.cert{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;padding:0;text-align:left;cursor:pointer;font:inherit;color:inherit}
+.cert:hover{border-color:var(--teal)}
+.cert .im{height:190px;background:#E4E4F2;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cert img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.cert .tx{padding:12px 16px}.cert b{display:block;font-size:.98rem}.cert span{color:var(--mute);font-size:.85rem}
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,980px);width:100%}
+dialog::backdrop{background:rgba(12,13,30,.82)}
+dialog img{width:100%;max-height:86vh;object-fit:contain;border-radius:8px;background:#fff}
+dialog button{position:absolute;top:-6px;right:-6px;background:var(--amber);border:0;border-radius:99px;width:36px;height:36px;font-size:1.2rem;cursor:pointer}
+.dwrap{position:relative;padding:8px}
+/* research / contact */
+.paper{background:var(--night);color:#DADBF0;border-radius:10px;padding:30px}
+.paper h3{font-size:1.4rem;color:#fff;margin-bottom:10px}.paper .chips li{background:transparent;border-color:#3A3C68;color:#C6C8E6}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.contact a{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;text-decoration:none;color:var(--ink);overflow-wrap:anywhere}
+.contact a:hover{border-color:var(--teal)}.contact small{display:block;color:var(--mute)}
+footer{margin-top:80px;border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mute);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+@media(max-width:800px){.hero .grid,.cols,.proj{grid-template-columns:1fr}.proj{gap:8px}section{padding-top:56px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.feed li.new{animation:none}}
+
+/* dark sidebar layout */
+:root{--bg:#111327;--ink:#ECECF7;--mute:#A9ABC8;--line:#2E3157;--card:#1A1D38;--teal:#9DA2FF;--teal-d:#C3C6FF;color-scheme:dark}
+body{background:var(--bg) radial-gradient(#2A2D52 1px,transparent 1px) 0 0/22px 22px}
+header.nav{position:fixed;inset:0 auto 0 0;width:230px;background:#0B0C1B;border:0;border-right:1px solid var(--line);overflow-y:auto}
+.nav .wrap{flex-direction:column;align-items:flex-start;justify-content:flex-start;height:auto;padding:32px 24px;gap:28px}
+.nav nav{flex-direction:column;gap:12px;overflow:visible}
+main,footer{margin-left:230px}
+.wrap{max-width:960px;padding:0 32px}
+html{scroll-padding-top:0}
+.hero .grid{grid-template-columns:1fr;gap:28px}
+.hero{padding-top:64px}.feed ul{min-height:236px}
+.btn.main{background:var(--teal);border-color:var(--teal);color:#111327}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:#111327}
+#projects .wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#projects h2,#projects .sub{grid-column:1/-1;margin-bottom:0}
+.proj{grid-template-columns:1fr;gap:10px;margin:0;align-content:start}
+.proj.featured{grid-column:1/-1}
+.skills{grid-template-columns:1fr;gap:10px}
+.skills>div{display:grid;grid-template-columns:200px 1fr;gap:16px;align-items:center;border:1px solid var(--line);border-radius:var(--r)}
+.skills h3{margin:0}
+.tl{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tl article{background:var(--card);border-top:3px solid var(--teal);border-radius:var(--r);padding:18px 20px;margin:0}
+.tl article:before{display:none}
+.cert .im{background:#23264A}
+@media(max-width:900px){
+header.nav{position:sticky;inset:0 0 auto 0;width:auto;border-right:0;border-bottom:1px solid var(--line)}
+.nav .wrap{padding:12px 20px;gap:8px}
+.nav nav{flex-direction:row;gap:16px;overflow-x:auto;max-width:100%}
+main,footer{margin-left:0}
+.wrap{padding:0 20px}
+html{scroll-padding-top:100px}
+#projects .wrap,.skills>div{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="logo" href="#home">Shashidhar Goud Sangam</a><nav aria-label="Sections"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#leadership">Leadership</a><a href="#recognitions">Recognitions</a><a href="#events">Events</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap grid"><div>
+<h1>Shashidhar Goud Sangam</h1><div class="role">Aspiring Cloud &amp; AI Engineer · B.Tech CSE (Data Science), 2027</div>
+<p class="intro">Final-year student building in cloud incident response, enterprise RAG and machine learning. Foundation in AWS, Python, SQL, Generative AI, Agentic AI and backend development. Salesforce Certified Agentforce Specialist.</p>
+<div class="btns"><a class="btn main" href="#projects">View projects</a><a class="btn" href="resume.pdf" download>Download resume</a><a class="btn" href="#contact">Contact me</a></div>
+<div class="social"><a href="https://github.com/Shashidhargoudsangam" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/shashidhargoud-sangam/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+<div class="feed" aria-label="Decorative incident feed inspired by the OpsPilot project"><div class="bar"><span>opspilot / incident-stream</span><span>demo</span></div><ul id="feed"></ul></div>
+</div></section>
+<section id="about"><div class="wrap"><h2>About me</h2><div class="cols"><div><p>I am a Computer Science and Engineering (Data Science) student at CMR Technical Campus, Hyderabad, passionate about building secure, reliable and intelligent cloud solutions.</p><p>My projects cover an AI-powered cloud incident response agent, an enterprise knowledge platform with permission-aware retrieval, a cognitive load estimation system and an LLM-based interview coach.</p></div><ul class="about-int"><li>Cloud computing and AWS</li><li>AIOps and incident response</li><li>Generative and agentic AI</li><li>Retrieval-augmented generation</li><li>Backend development</li><li>Application security and testing</li></ul></div></div></section>
+<section id="projects"><div class="wrap"><h2>Projects</h2><p class="sub">Four projects across cloud operations, enterprise AI and machine learning.</p><article class="proj featured"><div class="when">December 2026</div><div><h3>OpsPilot – AI-Powered Cloud Incident Response Agent</h3><p>An incident response agent that integrates AWS CloudWatch and S3, routes requests between LLMs, analyzes root causes and recommends recovery steps.</p><ul><li>Root cause analysis and recovery recommendations</li><li>Secure report storage and operational monitoring</li><li>1,684 passing tests and 97% application coverage</li></ul><p class="stack">Python, AWS CloudWatch, Amazon S3, Ollama, Streamlit, Pytest</p><a href="https://github.com/Shashidhargoudsangam/OpsPilot" target="_blank" rel="noopener">View OpsPilot repository</a></div></article><article class="proj"><div class="when">September 2026</div><div><h3>EnterpriseBrain – Enterprise Knowledge Intelligence &amp; Decision Platform</h3><p>An enterprise RAG platform for secure document retrieval and decision support.</p><ul><li>Role-Based Access Control and tenant isolation</li><li>Permission-aware retrieval</li><li>Evidence-backed citations</li></ul><p class="stack">Python, FastAPI, RAG, FAISS, Ollama, Knowledge Graphs</p><a href="https://github.com/Shashidhargoudsangam/EnterpriseBrain" target="_blank" rel="noopener">View EnterpriseBrain repository</a></div></article><article class="proj"><div class="when">June 2026 – September 2026</div><div><h3>MindGauge – Cognitive Load Estimation System</h3><p>A browser-based machine learning system that estimates cognitive workload using XGBoost.</p><ul><li>Multimodal assessment: PERCLOS, N-Back, Stroop, Reaction Time and NASA-TLX</li></ul><p class="stack">React, TypeScript, Node.js, PostgreSQL, XGBoost</p><a href="https://github.com/Shashidhargoudsangam/MINDGUAGE" target="_blank" rel="noopener">View MindGauge repository</a></div></article><article class="proj"><div class="when">July 2026</div><div><h3>AI Interview Preparation Assistant</h3><p>An LLM-powered platform for personalized technical and HR interview practice.</p><ul><li>AI question generation and answer evaluation</li><li>Scoring, feedback and learning roadmaps</li></ul><p class="stack">Python, Streamlit, Ollama, Qwen3</p><a href="https://github.com/Shashidhargoudsangam/AI-Interview-Preparation-Assistant" target="_blank" rel="noopener">View AI Interview Preparation Assistant repository</a></div></article></div></section>
+<section id="skills"><div class="wrap"><h2>Technical skills</h2><div class="skills"><div><h3>Cloud & AIOps</h3><ul class=chips><li>AWS</li><li>Amazon S3</li><li>AWS CloudWatch</li><li>Cloud Monitoring</li><li>Incident Response</li></ul></div><div><h3>Programming & data</h3><ul class=chips><li>Python</li><li>Java</li><li>SQL</li><li>PostgreSQL</li><li>Data Structures & Algorithms</li></ul></div><div><h3>AI & machine learning</h3><ul class=chips><li>Generative AI</li><li>Agentic AI</li><li>LLM Integration</li><li>RAG</li><li>FAISS</li><li>Ollama</li><li>Qwen3</li><li>XGBoost</li><li>Knowledge Graphs</li></ul></div><div><h3>Backend & development</h3><ul class=chips><li>FastAPI</li><li>Node.js</li><li>React</li><li>TypeScript</li><li>Streamlit</li></ul></div><div><h3>Testing & security</h3><ul class=chips><li>Pytest</li><li>Regression Testing</li><li>RBAC</li><li>Tenant Isolation</li></ul></div><div><h3>Other</h3><ul class=chips><li>Computer Networks</li><li>Salesforce Trailhead</li><li>Excel</li><li>Figma</li></ul></div><div><h3>Languages</h3><ul class=chips><li>English</li><li>Telugu</li><li>Hindi</li></ul></div></div></div></section>
+<section id="education"><div class="wrap"><h2>Education</h2><div class="tl"><article><h3>CMR Technical Campus</h3><div class="meta">September 2023 – Present · Hyderabad, Telangana</div><p>B.Tech, Computer Science &amp; Engineering (Data Science) · CGPA 8.03</p></article><article><h3>TSMS Junior College</h3><div class="meta">September 2021 – April 2023</div><p>Intermediate, MPC · Grade 9.63</p></article><article><h3>Indur High School</h3><div class="meta">2020 – 2021</div><p>Matriculation · Grade 10.0</p></article></div></div></section>
+<section id="leadership"><div class="wrap"><h2>Leadership &amp; activities</h2><div class="tl"><article><h3>Vice President – Luminos Science &amp; Spirituality Club</h3><div class="meta">August 2026 – Present · CMR Technical Campus</div><p>Leads technical and non-technical events, building leadership, communication, teamwork and time management.</p></article><article><h3>Organising Lead – Smart India Hackathon 2025</h3><div class="meta">September 2025 – October 2025 · Hyderabad</div><p></p></article></div></div></section>
+<section id="recognitions"><div class="wrap"><h2>Recognitions &amp; certifications</h2><p class="sub">Select a certificate to view it full size.</p><div class="certs" id="certgrid"><button class="cert" data-s="assets/certs/agentforce.jpg" data-a="Salesforce Certified Agentforce Specialist"><div class="im"><img src="assets/certs/agentforce.jpg" alt="Certificate: Salesforce Certified Agentforce Specialist"></div><div class="tx"><b>Salesforce Certified Agentforce Specialist</b><span>Salesforce · 27 Dec 2025 · Credential ID 7294057</span></div></button><button class="cert" data-s="assets/certs/aws-genai.jpg" data-a="Introduction to Generative AI – Art of the Possible"><div class="im"><img src="assets/certs/aws-genai.jpg" alt="Certificate: Introduction to Generative AI – Art of the Possible"></div><div class="tx"><b>Introduction to Generative AI – Art of the Possible</b><span>AWS Training &amp; Certification · Completed 06 Aug 2025</span></div></button></div><h3 style="margin:40px 0 14px;font-size:1.3rem">Awards</h3><div class="cards"><div class="card"><b>Smart India Hackathon 2024</b><span>Top 36</span></div><div class="card"><b>Hack4SDG 2024</b><span>Finalist</span></div><div class="card"><b>BITS Pilani Start-up Proposal 2024</b><span>Semi-Finalist</span></div></div></div></section>
+<section id="events"><div class="wrap"><h2>Events &amp; workshops</h2><div class="cards"><div class="card"><b>AWS Builder Center Workshop 2026</b><span>HITEX Exhibition Centre, Hyderabad</span></div><div class="card"><b>Smart India Hackathon 2025</b><span>Organising Lead</span></div></div></div></section>
+<section id="contact"><div class="wrap"><h2>Contact</h2><p class="sub">Open to internships and entry-level roles in cloud and AI.</p><div class="contact"><a href="mailto:shashidhargoudsangam@gmail.com"><small>Email</small>shashidhargoudsangam@gmail.com</a><a href="tel:+916301353515"><small>Phone</small>+91 6301353515</a><a href="https://github.com/Shashidhargoudsangam"><small>GitHub</small>github.com/Shashidhargoudsangam</a><a href="https://www.linkedin.com/in/shashidhargoud-sangam/"><small>LinkedIn</small>linkedin.com/in/shashidhargoud-sangam</a></div></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Shashidhar Goud Sangam</span><span><a href="https://github.com/Shashidhargoudsangam" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/shashidhargoud-sangam/" target="_blank" rel="noopener">LinkedIn</a></span></div></footer>
+<dialog id="dlg" aria-label="Certificate preview"><div class="dwrap"><button id="x" aria-label="Close">×</button><img id="big" alt=""></div></dialog>
+
+<script>
+const $=id=>document.getElementById(id),d=$('dlg');
+$('certgrid').addEventListener('click',e=>{const b=e.target.closest('.cert');if(!b)return;$('big').src=b.dataset.s;$('big').alt=b.dataset.a;d.showModal()});
+$('x').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()});
+const msgs=[["ok","cw.metrics","cpu=34%  healthy"],["ok","s3.put","report stored"],["warn","cw.alarm","5xx spike  detected"],["ok","llm.route","model selected"],["ok","rca","analyzing logs"],["warn","rca","likely cause found"],["ok","recover","steps recommended"],["ok","pytest","1684 passed"]];
+const feed=$('feed');let i=0;
+function add(){const m=msgs[i++%msgs.length],li=document.createElement('li');li.className='new';li.innerHTML=`<span class="t">${new Date().toTimeString().slice(0,8)}</span><span class="${m[0]}">${m[1]}</span><span>${m[2]}</span>`;feed.appendChild(li);while(feed.children.length>8)feed.firstChild.remove()}
+for(let k=0;k<6;k++)add();
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(add,1800);
+</script>
+</body>
+</html>
